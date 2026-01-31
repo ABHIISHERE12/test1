@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="container"></div>
+    <script>
+      const container = document.getElementById("container");
+      const list = document.createElement("ul");
+      container.appendChild(list);
+      list.innerHTML = `
+         <li style="color:red">Abhigyan-3</li>
+         <li style="color:yellow">Vaishakh-2</li>
+         <li style="color:black">none-90</li>
+      `;
+      list.style.backgroundColor = "blue";
+      list.style.color = "white";
+    </script>
+  </body>
+</html>
